@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+seaborn
+tqdm
+tensorflow-addons
+tensorflow
+pyarrow
+torch
+cvxpy
+PyPortfolioOpt
