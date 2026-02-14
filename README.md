@@ -1,8 +1,9 @@
-## Notebooks
+This repository provides the code required to reproduce the figures and tables from the paper  
+[*Synthetic Data for Portfolios: A Throw of the Dice Will Never Abolish Chance*](https://arxiv.org/abs/2501.03993).
 
-These notebooks generate the figures and analysis used in the paper [*Synthetic data for portfolios: A throw of the dice will never abolish chance*](https://arxiv.org/abs/2501.03993).
-## Directories
+## Repository Structure
 
-- `data`: datasets used by the pipeline
-- `gan_portfolios`: the main package with pipeline functions
-- `notebooks`: figure/table-generating notebooks
+- `data/` — datasets used in the experiments and pipeline  
+- `gan_portfolios/` — main package containing the core pipeline implementation  
+- `notebooks/` — Jupyter notebooks for generating the figures and tables
+
