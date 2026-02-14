@@ -1,5 +1,4 @@
-This repository provides the code required to reproduce the figures and tables from the paper  
-[*Synthetic Data for Portfolios: A Throw of the Dice Will Never Abolish Chance*](https://arxiv.org/abs/2501.03993).
+This repository provides the code required to reproduce the figures and tables from the paper [*Synthetic Data for Portfolios: A Throw of the Dice Will Never Abolish Chance*](https://arxiv.org/abs/2501.03993).
 
 ## Repository Structure
 
